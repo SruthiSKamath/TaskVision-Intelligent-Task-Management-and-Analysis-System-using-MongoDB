@@ -1,0 +1,3 @@
+Flask==2.3.2
+pymongo==4.4.0
+dnspython==2.3.0    # only needed for MongoDB Atlas SRV URIs

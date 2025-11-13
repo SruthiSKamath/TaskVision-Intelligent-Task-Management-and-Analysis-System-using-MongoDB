@@ -1,0 +1,52 @@
+:root{--bg:#f6f8fb;--card:#fff;--accent:#ed6cd7;--good:#16a34a;--bad:#ef4444}
+*{box-sizing:border-box}
+body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);margin:0;padding:20px;display:flex;min-height:100vh;align-items:center;justify-content:center}
+.container{width:100%;max-width:760px;background:var(--card);padding:28px;border-radius:12px;box-shadow:0 6px 20px rgba(19,24,40,0.06);text-align:center}
+h1{margin:0 0 12px;font-size:28px}
+.add-form{display:flex;gap:8px;justify-content:center;margin-bottom:16px}
+.add-form input{padding:10px 12px;font-size:16px;border-radius:8px;border:1px solid #e6e9ef;width:60%}
+.add-form button{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:#fff;cursor:pointer}
+.habits{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.habit-item{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:8px;border:1px solid #f0f2f5}
+.habit-left{display:flex;align-items:center;gap:12px}
+.habit-name{font-weight:600}
+.badge{font-size:12px;padding:6px 8px;border-radius:999px}
+.pending{background:#fff4f4;color:var(--bad)}
+.done{background:#f1fbf5;color:var(--good)}
+.controls button{border:none;background:transparent;cursor:pointer;font-size:18px;margin-left:8px}
+.hint{color:#6b7280;margin-top:14px;font-size:14px}
+body {
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+
+  /* Background image */
+  background: url('/static/track it.png') no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+}
+
+/* Optional overlay to make text readable */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 255, 255, 0.75); /* white overlay with transparency */
+  z-index: 0;
+}
+
+/* Container should be above overlay */
+.container {
+  background: rgba(255, 255, 255, 0.95); /* slightly transparent */
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
